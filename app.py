@@ -46,7 +46,7 @@ def reset_game():
 # ---------------- GUI ---------------- #
 
 root = tk.Tk()
-root.title("Number Guessing Game")
+root.title("Fucking Game")
 root.geometry("400x300")
 root.resizable(False, False)
 root.configure(bg="#f2f2f2")
